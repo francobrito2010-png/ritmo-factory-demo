@@ -87,6 +87,7 @@ html { color-scheme: dark; background: #09090a; }
 
 /* Por dentro: la tarjeta de luz crece mientras la zapatilla se abre */
 .dentro__fija { background: radial-gradient(rgba(255,255,255,.06) 1px, transparent 1.3px) 0 0 / 15px 15px; }
+@media (min-width: 821px) { .dentro__txt .rp-h2 { font-size: clamp(1.7rem, 3vw, 2.8rem); } }
 .pila { --a: 0; top: 52%; width: min(42vw, 60svh); }
 .pila__luz { position: absolute; inset: calc((1 - var(--a)) * 15% - var(--a) * 5%) calc((1 - var(--a)) * 13% - var(--a) * 6%) calc((1 - var(--a)) * 15% - var(--a) * 6%); border-radius: var(--curva); corner-shape: var(--forma); background: var(--luz); box-shadow: 0 0 140px -10px color-mix(in srgb, var(--c), transparent 45%); }
 .notas li { left: calc(100% + 104px); color: var(--rp-ink-2); }
